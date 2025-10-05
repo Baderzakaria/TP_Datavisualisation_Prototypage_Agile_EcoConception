@@ -1,0 +1,45 @@
+{
+  "timestamp": "20251005_210450",
+  "metrics": {
+    "r2_score": 0.7608857669756813,
+    "mae": 91765.63916251261,
+    "rmse": 190840.90139860086,
+    "relative_error": 30.573504359093512,
+    "cv_score_mean": 0.7504054913992627,
+    "cv_score_std": 0.0058413695064377475
+  },
+  "model_path": "../models/smartprice_model_20251005_210450.pkl",
+  "config": {
+    "data_path": "../../data/world_real_estate_data(147k).csv",
+    "model_path": "../models/",
+    "experiment_name": "smartprice_ai",
+    "performance_threshold": 0.75,
+    "retrain_frequency": "weekly",
+    "monitoring_enabled": true,
+    "auto_deploy": true,
+    "notification_webhook": null,
+    "mlflow_tracking_uri": "sqlite:///mlflow.db",
+    "model_registry": {
+      "enabled": true,
+      "staging_prefix": "staging_",
+      "production_prefix": "production_"
+    },
+    "data_validation": {
+      "enabled": true,
+      "min_samples": 1000,
+      "max_missing_ratio": 0.3,
+      "outlier_threshold": 3.0
+    },
+    "performance_monitoring": {
+      "r2_threshold": 0.7,
+      "mae_threshold": 100000,
+      "drift_threshold": 0.1,
+      "alert_frequency": "daily"
+    },
+    "deployment": {
+      "strategy": "blue_green",
+      "health_check_timeout": 300,
+      "rollback_threshold": 0.75
+    }
+  }
+}

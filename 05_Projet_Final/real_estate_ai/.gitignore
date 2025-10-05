@@ -1,0 +1,79 @@
+# Heavy Data Files (exclude from git)
+data/world_real_estate_data(147k).csv
+data/processed_world_real_estate_data.csv
+data/features_matrix.csv
+data/X_train.csv
+data/X_test.csv
+data/y_train.csv
+data/y_test.csv
+data/target_vector.csv
+data/generated_real_estate_dataset.csv
+
+# Large Model Files (exclude from git)
+models/*.pkl
+!models/sample_model.pkl
+models/reference_data.pkl
+models/production_model.pkl
+models/real_estate_model.pkl
+models/test_model.pkl
+models/smartprice_model_*.pkl
+models/scaler.pkl
+
+# Sample files (keep for testing)
+!sample/data/sample_*.csv
+!sample/models/sample_model.pkl
+!sample/SAMPLE_DATA_README.md
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Environment Variables
+.env
+.env.local
+
+# Coverage Reports
+htmlcov/
+.coverage
+coverage.xml
+
+# Distribution / Packaging
+dist/
+build/
+*.egg-info/

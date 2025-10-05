@@ -1,0 +1,11 @@
+{
+  "training_date": "2025-10-05T20:33:16.466094",
+  "dataset_size": 15000,
+  "train_size": 12000,
+  "test_size": 3000,
+  "cv_score_mean": 0.9432128534435673,
+  "cv_score_std": 0.0025541909034386277,
+  "test_mae": 37954.039789281815,
+  "test_r2": 0.9431619617692153,
+  "test_relative_error": 8.449645452051186
+}

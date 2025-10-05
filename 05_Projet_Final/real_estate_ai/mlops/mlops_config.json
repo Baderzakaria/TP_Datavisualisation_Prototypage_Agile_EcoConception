@@ -1,0 +1,33 @@
+{
+  "data_path": "../../data/world_real_estate_data(147k).csv",
+  "model_path": "../models/",
+  "experiment_name": "smartprice_ai",
+  "performance_threshold": 0.75,
+  "retrain_frequency": "weekly",
+  "monitoring_enabled": true,
+  "auto_deploy": true,
+  "notification_webhook": null,
+  "mlflow_tracking_uri": "sqlite:///mlflow.db",
+  "model_registry": {
+    "enabled": true,
+    "staging_prefix": "staging_",
+    "production_prefix": "production_"
+  },
+  "data_validation": {
+    "enabled": true,
+    "min_samples": 1000,
+    "max_missing_ratio": 0.3,
+    "outlier_threshold": 3.0
+  },
+  "performance_monitoring": {
+    "r2_threshold": 0.70,
+    "mae_threshold": 100000,
+    "drift_threshold": 0.1,
+    "alert_frequency": "daily"
+  },
+  "deployment": {
+    "strategy": "blue_green",
+    "health_check_timeout": 300,
+    "rollback_threshold": 0.75
+  }
+}
